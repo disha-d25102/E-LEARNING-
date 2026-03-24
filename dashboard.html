@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor-glow"></div>
+
+<!-- FLOATING ICONS -->
+<div class="bg-animation">
+  <span>📚</span>
+  <span>💻</span>
+  <span>🎓</span>
+  <span>🧠</span>
+  <span>📖</span>
+</div>
+
+<header>
+  <h1>Dashboard</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="course.html">Courses</a> 
+    <span id="userArea"></span>
+  </nav>
+</header>
+
+<div class="container">
+  <h2>Welcome <span id="userName"></span> 🎉</h2>
+
+  <div class="course-card">
+    <h3>Course Progress</h3>
+    <div class="progress-bar">
+      <div id="progress-fill"></div>
+    </div>
+    <p id="progress-text"></p> 
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
